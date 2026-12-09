@@ -1,2 +1,16 @@
+# Secrets
 .env
-*.json
+.streamlit/secrets.toml
+
+# Exported playlists (personal data)
+playlist*.json
+exports/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
