@@ -14,8 +14,12 @@ It has a web UI (Streamlit) backed by an API (FastAPI), plus a CLI.
 ## Web app
 
 ```sh
-./dev.sh
+./run.sh              # starts the API and the UI, then opens http://127.0.0.1:8501
+./run.sh --dev        # the API reloads when you change code
+./run.sh --no-browser # doesn't open a browser tab
 ```
+
+The script installs dependencies, warns if `.env` or `SPOTIFY_CLIENT_ID` is missing, and stops both processes on Ctrl+C.
 
 Or run the two processes yourself:
 
